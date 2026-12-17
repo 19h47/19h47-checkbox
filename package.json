@@ -42,10 +42,10 @@
 	"devDependencies": {
 		"@19h47/prettier-config": "^2.0.0",
 		"happy-dom": "^21.0.4",
-		"prettier": "^3.9.5",
+		"prettier": "^3.10.3",
 		"typescript": "^7.0.2",
-		"vite": "^8.1.4",
-		"vitest": "^4.1.10"
+		"vite": "^8.4.4",
+		"vitest": "^5.1.2"
 	},
 	"packageManager": "pnpm@10.12.1",
 	"prettier": "@19h47/prettier-config"
